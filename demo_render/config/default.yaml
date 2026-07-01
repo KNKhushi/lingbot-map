@@ -1,3 +1,4 @@
+hi hello
 scene:
   voxel_size: 0.001
   octree_level: 16
